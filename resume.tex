@@ -15,6 +15,7 @@
 
 \usepackage{simplecv}
 \usepackage{multicol}
+\usepackage[margin=0.5in]{geometry}
 
 \boldname{Philip}{Roshan Mathew}{N.}
 
@@ -25,6 +26,7 @@
 \headinginline{Roshan Mathew Philip}{
     %Website: \website{SweepingBishops.github.io} {\footnotesize (work in progress)}\\
     Email: \email{roshanm.philip@niser.ac.in} \\
+    \email{roshan.thakidiyel@gmail.com} \\
     %LinkedIn: \linkedin{name-surname} \\
     GitHub:\github{SweepingBishops}
 }
@@ -38,21 +40,21 @@
 
 % \import{sections/}{summary.tex}
 \import{sections/}{researchinterests.tex}
-\import{sections/}{experience.tex}
 %\pagebreak
+\import{sections/}{education.tex}
 \begin{multicols}{2}
-\import{sections/}{projects.tex}
+\import{sections/}{talks.tex}
 \columnbreak
 \import{sections/}{awards.tex}
 \end{multicols}
+\import{sections/}{experience.tex}
 %\import{sections/}{publications.tex}
 
 \begin{multicols}{2}
 \import{sections/}{skills.tex}
 \columnbreak
-\import{sections/}{talks.tex}
-\import{sections/}{extracurricular.tex}
+\import{sections/}{projects.tex}
 \end{multicols}
-\import{sections/}{education.tex}
+\import{sections/}{extracurricular.tex}
 
 \end{document}
